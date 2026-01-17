@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    margin:0;
+    padding:0;
+    background-color:#fdfde7;
+}
+h1{
+    color:#0b3d91;
+}
+.container{
+    border:3px solid green;
+    padding:20px;
+    width:500px;
+    margin:50px auto;
+    background-color:#fffde7;
+}
+button{
+    margin:15px;
+    padding:10px 20px;
+    background-color:#2196f3;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color:#0b7dda;
+}
+img{
+    width:150px;
+    margin:20px auto;
+}
+</style>
+</head>
+<body>
+<center>
+<div class="container">
+<h1> LIGHT SWITCH ON/OFF</h1>
+<h2> CLICK ON THE BUTTON TO SWITCH ON AND OFF THE LIGHT</h2>
+<img src="https://www.w3schools.com/js/pic_bulboff.gif" alt="lightbulb" id="bulb">
+<br>
+<button onclick="turnOn()"> TURN ON THE LIGHT</button>
+<button onclick="turnOff()"> TURN OFF THE LIGHT </button>
+</div>
+</center>
+<script>
+function turnOn(){
+    document.getElementById("bulb").src = "https://www.w3schools.com/js/pic_bulbon.gif";
+}
+function turnOff(){
+    document.getElementById("bulb").src = "https://www.w3schools.com/js/pic_bulboff.gif";
+}
+</script>
+</body>
+</html>
